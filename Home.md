@@ -35,7 +35,7 @@ Contributing
 We welcome contributions from the open-source community! To learn how to contribute to Logger-CLI, check out our [Contribution Guidelines]().
 
 License
-Logger-CLI is open-source software released under the [MIT License](). Feel free to use, modify, and distribute it in accordance with the terms of the license.
+Logger-CLI is open-source software released under the [MIT License](https://github.com/sanjeevrayasam/logger-cli/blob/main/LICENSE). Feel free to use, modify, and distribute it in accordance with the terms of the license.
 
 Acknowledgments
 We would like to thank all the contributors and users who have helped make Logger-CLI a valuable tool for developers.
