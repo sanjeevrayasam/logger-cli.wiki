@@ -16,7 +16,7 @@ Logger-CLI offers the following key features:
 * **Reports**: Logger-CLI can generate reports based on the logged tasks, allowing developers to gain insights into their productivity and time management.
 
 ## Installation
-To get started with Logger-CLI, follow the installation instructions in the [Installation Guide]().
+To get started with Logger-CLI, follow the installation instructions in the [Installation Guide](https://github.com/sanjeevrayasam/logger-cli/wiki/Installation-Guide).
 
 # Usage
 ## Logging a Task
