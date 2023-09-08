@@ -29,7 +29,7 @@ To access the dashboard, use the following command: ` log board `
 
 
 Getting Help
-If you need assistance or have questions, please visit our [Support Page]() or open an issue on our [GitHub Repository]().
+If you need assistance or have questions, please visit our [Support Page]() or open an issue on our [GitHub Repository](https://github.com/sanjeevrayasam/logger-cli).
 
 Contributing
 We welcome contributions from the open-source community! To learn how to contribute to Logger-CLI, check out our [Contribution Guidelines]().
